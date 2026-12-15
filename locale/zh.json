@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "pkill 自匹配守卫",
-    "description": "拦下 pkill / pgrep / pidwait -f 的模式会匹配到命令自身的 bash 命令，并在拒绝理由里给出四种改法。",
-    "detail": "docs/DETAIL.md"
+    "title": "pkill 自匹配守卫（dsh-pkill-guard）",
+    "description": "拦下 pkill / pgrep / pidwait -f 的模式会匹配到命令自身的 bash 命令，并在拒绝理由里给出四种改法。"
   }
 }

@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- 家族样式：新增 36×36 图标 `icon.svg`（蓝色守卫盾 + 青色 shell 提示符），顶层 `icon`、`./icon` 与 `./locale/*.json` 导出就位。
+- locale 标题带包名（`pkill 自匹配守卫（dsh-pkill-guard）`），移除 `meta.detail`：详情页回落到 README。
+- README 改为中文为主 + 末尾 English summary，徽章换成家族的 CI / npm / License / DSH verified；合并原 `README.zh-CN.md` 与 `docs/DETAIL.md`，两者删除。
+- package.json：中文描述、顶层 `icon`、`./package.json` 导出；`files` 补齐 README 与 LICENSE，去掉 `docs`。
+- `release.yml`：tag 必须与 `package.json` 版本一致，否则发布步骤失败。
+- 新增 `test/package-shape.test.mjs`，守护展示契约（导出、locale 对齐、图标、README 结构）。
+
 ## 0.1.1 (2026-12-15)
 
 - 切换到 GitHub Actions OIDC Trusted Publishing（`release.yml` 打 tag 即发，无需 token，带 provenance）。

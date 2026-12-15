@@ -1,7 +1,6 @@
 {
   "meta": {
-    "title": "pkill self-match guard",
-    "description": "Blocks bash commands whose pkill, pgrep or pidwait -f pattern would match the command itself, and explains four fixes in the denial.",
-    "detail": "docs/DETAIL.md"
+    "title": "Pkill self-match guard (dsh-pkill-guard)",
+    "description": "Blocks bash commands whose pkill, pgrep or pidwait -f pattern would match the command itself, and explains four fixes in the denial."
   }
 }
