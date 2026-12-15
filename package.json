@@ -1,6 +1,6 @@
 {
   "name": "dsh-pkill-guard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "拦下会误杀自身的 pkill / pgrep / pidwait -f 命令（bash 执行前守卫），并在拒绝理由里给出四种改法。",
   "icon": "./icon.svg",
   "type": "module",

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2 (2026-12-15)
 
 - 家族样式：新增 36×36 图标 `icon.svg`（蓝色守卫盾 + 青色 shell 提示符），顶层 `icon`、`./icon` 与 `./locale/*.json` 导出就位。
 - locale 标题带包名（`pkill 自匹配守卫（dsh-pkill-guard）`），移除 `meta.detail`：详情页回落到 README。
