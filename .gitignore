@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.npmrc
+npm-debug*
+.DS_Store

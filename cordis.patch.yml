@@ -1,0 +1,6 @@
+# dsh-pkill-guard bundle patch.
+# 座位用 block 序列书写（方括号流式序列会被解析成幽灵行，见 dsh-l 的 cordis.patch.yml 注释）。
+- insert:
+    - id: pkill-guard
+      name: 'dsh-pkill-guard'
+      config: {}
