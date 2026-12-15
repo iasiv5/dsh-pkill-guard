@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-15)
+
+- 切换到 GitHub Actions OIDC Trusted Publishing（`release.yml` 打 tag 即发，无需 token，带 provenance）。
+
 ## 0.1.0 (2026-12-15)
 
 首发。执行前拒绝 `pkill` / `pgrep` / `pidwait -f` 模式会匹配到命令自身文本的 bash 调用。

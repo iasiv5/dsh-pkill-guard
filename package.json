@@ -1,6 +1,6 @@
 {
   "name": "dsh-pkill-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Denies bash commands whose pkill, pgrep or pidwait -f pattern would match the command itself, and explains four ways out.",
   "type": "module",
   "keywords": [
@@ -47,8 +47,12 @@
     "node": ">=20"
   },
   "dsh": {
-    "engines": { "dsh": ">=0.2.2-rc.5" },
-    "bundle": { "patch": "./cordis.patch.yml" }
+    "engines": {
+      "dsh": ">=0.2.2-rc.5"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
