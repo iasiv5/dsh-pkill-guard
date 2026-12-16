@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/dsh-pkill-guard?label=npm)](https://www.npmjs.com/package/dsh-pkill-guard)
 [![CI](https://img.shields.io/github/actions/workflow/status/iasiv5/dsh-pkill-guard/ci.yml?branch=main&label=CI)](https://github.com/iasiv5/dsh-pkill-guard/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/iasiv5/dsh-pkill-guard?label=License)](./LICENSE)
-![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2%20verified-2563eb)
+![DSH](https://img.shields.io/badge/DSH-0.3.0--rc.2_%7C_0.3.0--rc.3_verified-2563eb)
 
 [English summary](#english-summary) · 中文
 
@@ -55,6 +55,7 @@ dsh plugin --profile web add dsh-pkill-guard
 ## 验证
 
 - 2026-12-15，生产 Web 实例（DSH 0.3.0-rc.2）：agent 执行自匹配的 `pgrep -f` 调用，被守卫拒绝，拒绝理由列出上述四种改法。
+- 2026-12-16，生产 Web 实例（DSH 0.3.0-rc.3）：agent 执行复合命令中的自匹配 `pkill -f "bin.js pinsrc3"`，被守卫拒绝并逐条列出锚定开头 / `-A` / 方括号 / 先 `pkill -af` 取 PID 四种改法。
 - 仓库测试：`node --test` 全绿（17 个测试块）。
 
 ## 退役判据
